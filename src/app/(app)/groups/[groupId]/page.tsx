@@ -7,6 +7,7 @@ import { BalanceList } from "@/components/BalanceList";
 import { DeletionBanner } from "@/components/DeletionBanner";
 import { ExpenseList } from "@/components/ExpenseList";
 import { InviteLink } from "@/components/InviteLink";
+import { SimplifiedSummary } from "@/components/SimplifiedSummary";
 import {
   BackLink,
   Card,
@@ -71,6 +72,10 @@ export default function GroupPage() {
             <Loading />
           )}
         </div>
+      </Card>
+
+      <Card>
+        <SimplifiedSummary group={group} expenses={expenses} error={expensesError} me={me} />
       </Card>
 
       <Card>

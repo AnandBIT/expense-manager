@@ -10,6 +10,7 @@ Split group expenses and track who owes whom. Next.js frontend, Firebase Authent
 - Each person sees net balances per person, e.g. "You have to pay ₹50 to Bob" / "Alice owes you ₹50". Tap a person to see the expenses behind it, and an expense to see its breakup.
 - Expenses can be sorted by date, amount or who paid, and grouped into collapsible sections per day (with that day's total) or per person.
 - Settling a share takes two steps: the person who owes taps **I've paid** (it shows as *pending verification*), then the payer taps **Received**. The payer can also mark a share received directly, or tap **Not received** to reject it.
+- **Simplified summary** shows the fewest payments that would settle everything still unpaid in the group, e.g. "Neha pays Rahul ₹2,900", with everyone's total and the shares behind it. It's read-only: shares are still settled one by one as above, and shares marked as paid but not yet confirmed aren't counted.
 - Only the person who added an expense can edit or delete it, and only until a payment on it has been confirmed.
 - Any member can rename the group, reset its invite link (the old link stops working), or remove someone, which also resets the link. Anyone can leave. People can only leave or be removed once all their shares are settled.
 - Deleting a group needs every member's approval: one person asks, and the others approve or reject. Once everyone approves, the group and all its expenses are deleted.
